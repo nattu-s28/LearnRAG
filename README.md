@@ -1,1 +1,1 @@
-# LearnRAG
+# Retrival Augumented Genaration
