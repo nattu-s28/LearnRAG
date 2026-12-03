@@ -60,7 +60,6 @@ def split_documents(documents, chunk_size=1000, chunk_overlap=0):
     
     return chunks
 
-
 def create_vector_store(chunks, persist_directory="db/chroma_db"):
     """Create and persist ChromaDB vector store"""
     print("Creating embeddings and storing in ChromaDB...")
